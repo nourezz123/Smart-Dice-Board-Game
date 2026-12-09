@@ -1,3 +1,5 @@
-# Large self-contained Plotly charts (embed the full plotly.js library): exclude from language stats
+# Language statistics (GitHub Linguist)
+# Large self-contained Plotly charts embed the full plotly.js library, so they are excluded.
+# Small charts that load Plotly from a CDN still count as HTML.
 experiments/results/checkpoint_3/*.html linguist-generated=true
 experiments/results/ext6c_curves.html linguist-generated=true
