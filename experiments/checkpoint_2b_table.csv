@@ -1,0 +1,6 @@
+algo,n,n_converged,success_mean,success_std,moves_mean,moves_std,gap_mean,conv_ep_mean,conv_ep_std,conv_ts_mean,conv_ts_std,time_mean,time_std
+qlearning,5,5,1.0,0.0,3.0,0.0,0.0,10.0,0.0,,0.0,0.3,0.1
+sarsa,5,5,1.0,0.0,3.0,0.0,0.0,10.0,0.0,,0.0,0.3,0.0
+dqn,5,5,1.0,0.0,3.0,0.0,0.0,155.8,22.6,1800.0,273.9,23.3,4.6
+ppo,5,5,1.0,0.0,3.0,0.0,0.0,117.6,169.1,1300.0,1788.9,29.4,1.0
+a2c,5,5,1.0,0.0,3.0,0.0,0.0,56.0,23.7,600.0,223.6,26.4,0.4
