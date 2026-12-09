@@ -1,0 +1,13 @@
+setting,algo,runs,success,moves,gap_vs_bfs,reached_best,ep_to_optimal,time_s
+episodes=100,qlearning,5,1.0,5.8,1.8,2,17.5,0.038
+episodes=100,sarsa,5,1.0,5.8,1.8,0,15.0,0.036
+episodes=300,qlearning,5,1.0,4.6,0.6,1,20.0,0.091
+episodes=300,sarsa,5,1.0,4.6,0.6,0,25.0,0.088
+episodes=1000,qlearning,5,1.0,6.0,2.0,0,,0.441
+episodes=1000,sarsa,5,1.0,4.0,0.0,0,25.0,0.259
+episodes=3000,qlearning,5,1.0,7.0,3.0,5,675.0,0.731
+episodes=3000,sarsa,5,1.0,4.0,0.0,0,45.0,0.394
+episodes=10000,qlearning,5,1.0,7.0,3.0,5,650.0,1.475
+episodes=10000,sarsa,5,1.0,6.6,2.6,3,50.0,0.817
+episodes=20000,qlearning,5,1.0,7.0,3.0,5,700.0,3.069
+episodes=20000,sarsa,5,1.0,7.0,3.0,5,11100.0,1.999

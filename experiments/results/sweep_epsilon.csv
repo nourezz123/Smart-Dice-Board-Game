@@ -1,0 +1,21 @@
+setting,algo,runs,success,moves,gap_vs_bfs,reached_best,ep_to_optimal,time_s
+eps_end=0.0,qlearning,5,1.0,7.0,3.0,5,700.0,2.315
+eps_end=0.0,sarsa,5,1.0,6.6,2.6,3,11000.0,1.298
+eps_end=0.05,qlearning,5,1.0,7.0,3.0,5,700.0,2.357
+eps_end=0.05,sarsa,5,1.0,7.0,3.0,5,11100.0,1.336
+eps_end=0.2,qlearning,5,1.0,7.0,3.0,5,600.0,2.62
+eps_end=0.2,sarsa,5,1.0,7.0,3.0,5,13500.0,1.39
+eps_end=0.5,qlearning,5,1.0,7.0,3.0,5,600.0,3.097
+eps_end=0.5,sarsa,5,1.0,6.4,2.4,2,12500.0,1.586
+decay_fraction=0.1,qlearning,5,1.0,7.0,3.0,5,700.0,1.507
+decay_fraction=0.1,sarsa,5,1.0,7.0,3.0,5,6000.0,1.069
+decay_fraction=0.4,qlearning,5,1.0,7.0,3.0,5,500.0,2.023
+decay_fraction=0.4,sarsa,5,1.0,7.0,3.0,5,9500.0,1.255
+decay_fraction=0.7,qlearning,5,1.0,7.0,3.0,5,700.0,2.363
+decay_fraction=0.7,sarsa,5,1.0,7.0,3.0,5,11100.0,1.331
+decay_fraction=1.0,qlearning,5,1.0,7.0,3.0,5,700.0,2.705
+decay_fraction=1.0,sarsa,5,1.0,7.0,3.0,5,7900.0,1.442
+no exploration (eps=0 always),qlearning,5,1.0,6.0,2.0,0,,1.195
+no exploration (eps=0 always),sarsa,5,1.0,6.2,2.2,0,,1.012
+constant eps=0.3,qlearning,5,1.0,7.0,3.0,5,1500.0,1.849
+constant eps=0.3,sarsa,5,1.0,6.2,2.2,1,11500.0,1.11

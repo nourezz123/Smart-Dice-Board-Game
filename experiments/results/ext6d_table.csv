@@ -1,0 +1,3 @@
+n,algo,n_seeds,success,moves,bfs_moves,gap_vs_bfs,steps_to_90,n_reached,total_steps,time_s
+200,qlearning,1,1.0,9.0,5,4.0,735.0,1,25223.0,0.43
+200,dqn,1,1.0,9.0,5,4.0,12000.0,1,30000.0,39.87

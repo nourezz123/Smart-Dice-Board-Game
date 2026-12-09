@@ -1,0 +1,7 @@
+board,algo,preset,seed,episodes,final_success,final_moves,bfs_moves,gap_vs_bfs,sustained_episode,sustained90_episode,optimal_episode,preset_optimum,time_s,game_moves,game_ladders,game_snakes,game_invalid,game_won,board_name
+3,qlearning,initial,0,20000,0.0,50.0,4,46.0,,,,322.0,13.398975849151611,50,21,9,0,False,board3_original_87to24
+3,qlearning,initial,1,20000,0.0,50.0,4,46.0,,,,322.0,11.769711256027222,50,21,9,0,False,board3_original_87to24
+3,qlearning,initial,2,20000,0.0,50.0,4,46.0,,,,322.0,11.745960474014282,50,21,9,0,False,board3_original_87to24
+3,sarsa,initial,0,20000,1.0,7.0,4,3.0,100.0,100.0,,322.0,1.6668167114257812,7,4,0,0,True,board3_original_87to24
+3,sarsa,initial,1,20000,1.0,7.0,4,3.0,100.0,100.0,,322.0,1.5853185653686523,7,4,0,0,True,board3_original_87to24
+3,sarsa,initial,2,20000,1.0,7.0,4,3.0,100.0,100.0,,322.0,1.6122124195098877,7,4,0,0,True,board3_original_87to24
