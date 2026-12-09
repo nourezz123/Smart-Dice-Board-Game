@@ -166,7 +166,7 @@ The course brief says (paraphrased): use RL to solve Sudoku, **the board game in
 
 Decisions:
 - **Game:** the Smart Dice Board Game from the PDF.
-- **Environment:** a custom Gymnasium environment (`src/gym_env.py`) wrapping the existing `DiceBoardEnv`, so the rules exist in one place. A quick web search by Claude on 2026-11-26 found no ready-made snakes-and-ladders Gymnasium environment with agent-chosen dice (only arcade *Snake* environments, which are a different game). Re-check before submitting and state the keywords searched and the result in the report.
+- **Environment:** a custom Gymnasium environment (`src/gym_env.py`) wrapping the existing `DiceBoardEnv`, so the rules exist in one place. A web search on 2026-11-26 found no ready-made snakes-and-ladders Gymnasium environment with agent-chosen dice (only arcade *Snake* environments, which are a different game). Re-check before submitting and state the keywords searched and the result in the report.
 - **Main algorithms (the "three approaches"):** Stable-Baselines3 **DQN, PPO, A2C**.
 - **Baselines:** the tabular Q-Learning and SARSA already built (the PDF requires a Q-Learning vs SARSA comparison) and Expected SARSA (optional), plus BFS as the optimal reference.
 - **Why these three DRL algorithms** (repeat in the report):
