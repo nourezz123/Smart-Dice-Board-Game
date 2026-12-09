@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+plotly
+pytest
+gymnasium
+stable-baselines3
+torch
+kaleido
+streamlit>=1.50
