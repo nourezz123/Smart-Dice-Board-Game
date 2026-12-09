@@ -1,3 +1,3 @@
 # Generated experiment outputs: exclude from GitHub language stats
 experiments/results/** linguist-generated=true
-*.ipynb linguist-documentation=false
+*.html linguist-generated=true
